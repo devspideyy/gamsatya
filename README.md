@@ -1,6 +1,6 @@
-<h1 align="center">GramSatya · গ্রামসত্য</h1>
+<h1 align="center"><img src="docs/images/banner.svg" width="100%" alt="GramSatya"></h1>
 
-<p align="center"><b>Checks what a village council reports against what cheap solar sensors measure.</b></p>
+<p align="center"><b>গ্রামসত্য checks what a village council reports against what cheap solar sensors measure.</b></p>
 
 <p align="center">
   <a href="https://gamsatya.vercel.app"><b>Live demo</b></a> ·
